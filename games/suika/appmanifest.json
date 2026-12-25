@@ -1,0 +1,42 @@
+{
+	"name": "Generic Suika Game Knockoff",
+	"short_name": "Generic Suika Game Knockoff",
+	"description": "1.0.0 - first release\n1.0.1 - dupe glitch \"fix\"\n2.0.0 - combining effect, score and high score, the ability to lose and play again, audio, slower combining\n2.1.0 - physics adjustments\n3.0.0 - dark green no longer clips wall, colorblind mode added\n3.0.1 - fixed game over screen not appearing\n3.1.0 - finally patched the elusive ball duplication bug\n3.1.1 - fixed balls still moving after game over\n4.0.0 - physics adjustments, difficulty increase, tweaks to ball combining, added app icons, decreased odds of getting yellow balls when above 300 points (therefore increasing the chances of getting other balls), added an indicator for the cooldown",
+	"start_url": "index.html",
+	"display": "fullscreen",
+	"orientation": "landscape",
+	"background_color": "#ffffff",
+	"icons": [
+		{
+			"src": "icons/icon-16.png",
+			"sizes": "16x16",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-32.png",
+			"sizes": "32x32",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-64.png",
+			"sizes": "64x64",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-128.png",
+			"sizes": "128x128",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-256.png",
+			"sizes": "256x256",
+			"type": "image/png"
+		},
+		{
+			"src": "icons/icon-512.png",
+			"sizes": "512x512",
+			"type": "image/png"
+		}
+	],
+	"screenshots": []
+}

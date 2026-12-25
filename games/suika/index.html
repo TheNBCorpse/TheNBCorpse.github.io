@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Generic Suika Game Knockoff</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+
+<meta name="generator" content="Scirra Construct">
+	<meta name="author" content="TheNBCorpse">
+	<meta name="description" content="1.0.0 - first release
+1.0.1 - dupe glitch &quot;fix&quot;
+2.0.0 - combining effect, score and high score, the ability to lose and play again, audio, slower combining
+2.1.0 - physics adjustments
+3.0.0 - dark green no longer clips wall, colorblind mode added
+3.0.1 - fixed game over screen not appearing
+3.1.0 - finally patched the elusive ball duplication bug
+3.1.1 - fixed balls still moving after game over
+4.0.0 - physics adjustments, difficulty increase, tweaks to ball combining, added app icons, decreased odds of getting yellow balls when above 300 points (therefore increasing the chances of getting other balls), added an indicator for the cooldown">
+	<link rel="manifest" href="appmanifest.json">
+	<link rel="apple-touch-icon" sizes="128x128" href="icons/icon-128.png">
+	<link rel="apple-touch-icon" sizes="256x256" href="icons/icon-256.png">
+	<link rel="apple-touch-icon" sizes="512x512" href="icons/icon-512.png">
+	<link rel="icon" type="image/png" href="icons/icon-512.png">
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+
+<script>
+if (location.protocol.substr(0, 4) === "file")
+{
+	alert("Web exports won't work until you upload them. (When running on the file: protocol, browsers block many features from working for security reasons.)");
+}
+</script>
+
+	<noscript>
+		<div id="notSupportedWrap">
+			<h2 id="notSupportedTitle">This content requires JavaScript</h2>
+			<p class="notSupportedMessage">JavaScript appears to be disabled. Please enable it to view this content.</p>
+		</div>
+	</noscript>
+	<script src="scripts/supportcheck.js"></script>
+	<script src="scripts/offlineclient.js" type="module"></script>
+	<script src="scripts/main.js" type="module"></script>
+	<script src="scripts/register-sw.js" type="module"></script>
+
+</body>
+</html>
