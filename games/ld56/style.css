@@ -10,19 +10,6 @@ body {
 	color: white;
 }
 
-input[type="file"] {
-	color: black;
-}
-
-/* for scaling checkboxes according to the font size */
-.c3-auto-size-checkbox {
-	font-size: 1em;
-	width: 1em;
-	height: 1em;
-	vertical-align: bottom;
-	margin: 0.1em 0.25em;
-}
-
 html, body, canvas {
 	touch-action-delay: none;
 	touch-action: none;
@@ -40,7 +27,7 @@ canvas, .c3htmlwrap {
 	pointer-events: none;
 }
 
-.c3htmlwrap[interactive] > * {
+.c3htmlwrap > * {
 	pointer-events: auto;
 }
 
